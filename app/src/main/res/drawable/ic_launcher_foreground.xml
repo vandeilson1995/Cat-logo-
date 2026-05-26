@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Centered golden beverage bottle logo silhouette -->
+    <!-- Safe center limit is within 66dp area -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M48,82 C44,82 43,80 43,76 L43,48 C43,42 48,34 50,30 L50,22 L47,22 C45.9,22 45,21.1 45,20 C45,18.9 45.9,18 47,18 L61,18 C62.1,18 63,18.9 63,20 C63,21.1 62.1,22 61,22 L58,22 L58,30 C60,34 65,42 65,48 L65,76 C65,80 64,82 60,82 Z" />
+    
+    <!-- Premium sparkles / bubbles to represent cold carbonated drinks/beer -->
+    <path
+        android:fillColor="#FFE082"
+        android:pathData="M37,50 C37,48.3 38.3,47 40,47 C41.7,47 43,48.3 43,50 C43,51.7 41.7,53 40,53 C38.3,53 37,51.7 37,50 Z" />
+    <path
+        android:fillColor="#FFE082"
+        android:pathData="M69,60 C69,58.9 69.9,58 71,58 C72.1,58 73,58.9 73,60 C73,61.1 72.1,62 71,62 C69.9,62 69,61.1 69,60 Z" />
+    <path
+        android:fillColor="#FFE082"
+        android:pathData="M39,69 C39,67.9 39.9,67 41,67 C42.1,67 43,67.9 43,69 C43,70.1 42.1,71 41,71 C39.9,71 39,70.1 39,69 Z" />
+
+    <!-- Stylized emblem glass star sparkles -->
+    <path
+        android:fillColor="#FFE082"
+        android:pathData="M51,40 L57,40 L57,44 L51,44 Z" />
+</vector>

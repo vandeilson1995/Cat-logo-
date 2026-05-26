@@ -1,0 +1,6 @@
+{
+  "name": "Depósito o Lolo",
+  "description": "App de gestão de estoque, vendas e relatórios de lucros para o Depósito de Bebidas o Lolo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
